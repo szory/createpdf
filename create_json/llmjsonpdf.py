@@ -54,6 +54,7 @@ def json_details_of_offer(query):
                 "YAKXS_5x25_mm2": ilość obwodów (domyślna wartość "0"), typ string,
                 "YDY_5x4_mm2": ilość obwodów (domyślna wartość "0"), typ string,
                 "YDY_5x6_mm2": ilość obwodów (domyślna wartość "0"), typ string,
+                "YDY_5x16_mm2": ilość obwodów (domyślna wartość "0"), typ string,
                 "YKY_3x4_mm2": ilość obwodów (domyślna wartość "0"), typ string,
                 "YDYp_3x2_5_mm2": ilość obwodów (domyślna wartość "0"), typ string,
                 "YDYp_3x1_5_mm2": ilość obwodów (domyślna wartość "0"), typ string,

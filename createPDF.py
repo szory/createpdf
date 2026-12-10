@@ -224,7 +224,7 @@ def parse_html_tables_petla_zwarcia(json: DataProtocol, html_source):
             if type(item["pomiar"]) == float:
                 ocena = ('tak' if item["pomiar"] <= za_obl else 'nie')
             elif type(item["pomiar"]) == str:
-                if (item["pomiar"] == "NU" or item["pomiar"] == "BU"):
+                if (item["pomiar"] == "NU" or item["pomiar"] == "BU" or item["pomiar"] == "US"):
                     ocena = "nie"
                     isFailure = True
 
@@ -265,6 +265,11 @@ def parse_html_tables_petla_zwarcia(json: DataProtocol, html_source):
                             <td class='lp'>2</td>
                             <td class="td100px">NU</td>
                             <td class="td200px">Nieskuteczne Uziemienie</td>
+                        </tr>
+                        <tr>
+                            <td class='lp'>2</td>
+                            <td class="td100px">US</td>
+                            <td class="td200px">Uszkodzone Gniazdo</td>
                         </tr>
                      </tbody>
                 </table>"""
@@ -401,8 +406,8 @@ def parse_html_protokol_petli_zwarcia(json: DataProtocol, html_source):
                 usterki_lista.append(str(i) + ") Lokalizacja: " + item["lokalizacja"] + ", Gniazdo nr: " + item["nr"])
                 i = i + 1
         elif type(item["pomiar"]) == str:
-            if (item["pomiar"] == "BU" or item["pomiar"] == "NU"):
-                usterki_lista.append(str(i) + ") Lokalizacja: " + item["lokalizacja"] + ", Gniazdo nr: " + item["nr"])
+            if (item["pomiar"] == "BU" or item["pomiar"] == "NU" or item["pomiar"] == "US"):
+                usterki_lista.append(str(i) + ") Lokalizacja: " + item["lokalizacja"] + ", Gniazdo nr: " + item["nr"] + (", usterka gniazda" if item["pomiar"] == "US" else ""))
                 i = i + 1
     orzeczenie = """
         Pomiary impedancji pętli zwarcia spełniają wymagania normy PN-HD 60364-4-41:2017-09
@@ -465,7 +470,7 @@ if __name__ == "__main__":
     #
     # E:\\POMIARY\\ELEKTRYCZNE\\schematy\\Borkowo_Mietowa\\Borkowo - Mietowa - 3.json
     # not worry about closing files, the with statement takes care of that.
-    with open("""E:\POMIARY\ELEKTRYCZNE\schematy\Gdańsk-Szafarnia-11\Części-Wspólne\Biuro-Portiernia\Biuro-Portiernia.json""", 'r', encoding='utf-8') as file:
+    with open("""E:\POMIARY\ELEKTRYCZNE\schematy\Gdańsk-Szafarnia-11\Basen\Basen.json""", 'r', encoding='utf-8') as file:
         data = json.load(file)
 
     dr = DataProtocol(**data)

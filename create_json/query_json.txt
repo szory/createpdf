@@ -48,15 +48,74 @@ pętle zwarcia gniazd:
     - gniazdo 0.89, miejsce instalacji: basen,
 
 rcd:
-    - producent: "FAEL", nr: 1, miejsce instalacji: "biuro", volt: 230, typ: "B20/2/003", amper_wywolania_pomiar: 24, czas_pomiar: 34,
+    - producent: "EATON", miejsce instalacji: "recepcja", volt: 230, typ: "HNC 25/2/003", amper_wywolania_pomiar: 22, czas_pomiar: 21,
+    - producent: "EATON", miejsce instalacji: "recepcja", volt: 230, typ: "HNC 25/2/003", amper_wywolania_pomiar: 24, czas_pomiar: 22,
+    - producent: "EATON", miejsce instalacji: "recepcja", volt: 230, typ: "HNC 25/2/003", amper_wywolania_pomiar: 21, czas_pomiar: 26,
+    - producent: "EATON", miejsce instalacji: "recepcja", volt: 230, typ: "HNC 25/2/003", amper_wywolania_pomiar: 24, czas_pomiar: 34,
+    - producent: "EATON", miejsce instalacji: "recepcja", volt: 230, typ: "HNC 25/2/003", amper_wywolania_pomiar: 24, czas_pomiar: 34,
+    - producent: "EATON", miejsce instalacji: "recepcja", volt: 230, typ: "HNC 25/2/003", amper_wywolania_pomiar: 22, czas_pomiar: 21,
+    - producent: "EATON", miejsce instalacji: "recepcja", volt: 230, typ: "HNC 25/2/003", amper_wywolania_pomiar: 26, czas_pomiar: 34,
+    - producent: "EATON", miejsce instalacji: "recepcja", volt: 230, typ: "HNC 25/2/003", amper_wywolania_pomiar: 24, czas_pomiar: 22,
+    - producent: "EATON", miejsce instalacji: "recepcja", volt: 230, typ: "HNC 25/2/003", amper_wywolania_pomiar: 24, czas_pomiar: 20,
+    - producent: "EATON", miejsce instalacji: "recepcja", volt: 230, typ: "HNC 25/2/003", amper_wywolania_pomiar: 27, czas_pomiar: 34,
+    - producent: "EATON", miejsce instalacji: "recepcja", volt: 230, typ: "HNC 25/2/003", amper_wywolania_pomiar: 24, czas_pomiar: 34,
+    - producent: "EATON", miejsce instalacji: "recepcja", volt: 230, typ: "HNC 25/2/003", amper_wywolania_pomiar: 27, czas_pomiar: 34,
+    - producent: "EATON", miejsce instalacji: "recepcja", volt: 230, typ: "HNC 25/2/003", amper_wywolania_pomiar: 24, czas_pomiar: 12,
+    - producent: "EATON", miejsce instalacji: "recepcja", volt: 230, typ: "HNC 25/2/003", amper_wywolania_pomiar: 26, czas_pomiar: 34,
+    - producent: "EATON", miejsce instalacji: "recepcja", volt: 230, typ: "HNC 25/2/003", amper_wywolania_pomiar: 24, czas_pomiar: 34,
+    - producent: "EATON", miejsce instalacji: "recepcja", volt: 230, typ: "HNC 25/2/003", amper_wywolania_pomiar: 24, czas_pomiar: 34,
+    - producent: "EATON", miejsce instalacji: "recepcja", volt: 230, typ: "HNC 25/2/003", amper_wywolania_pomiar: 24, czas_pomiar: 19,
+    - producent: "EATON", miejsce instalacji: "recepcja", volt: 230, typ: "HNC 25/2/003", amper_wywolania_pomiar: 24, czas_pomiar: 28,
+    - producent: "EATON", miejsce instalacji: "recepcja", volt: 230, typ: "HNC 25/2/003", amper_wywolania_pomiar: 24, czas_pomiar: 28,
+    - producent: "EATON", miejsce instalacji: "recepcja", volt: 230, typ: "HNC 25/2/003", amper_wywolania_pomiar: 27, czas_pomiar: 30,
+
+    - producent: "EATON", miejsce instalacji: "recepcja", volt: 230, typ: "HNC 25/4/003", amper_wywolania_pomiar: 27, czas_pomiar: 30,
+    - producent: "EATON", miejsce instalacji: "recepcja", volt: 230, typ: "HNC 25/4/003", amper_wywolania_pomiar: 24, czas_pomiar: 28,
+    - producent: "EATON", miejsce instalacji: "recepcja", volt: 230, typ: "HNC 25/4/003", amper_wywolania_pomiar: 26, czas_pomiar: 19,
+    - producent: "EATON", miejsce instalacji: "recepcja", volt: 230, typ: "HNC 25/4/003", amper_wywolania_pomiar: 24, czas_pomiar: 22,
+    - producent: "EATON", miejsce instalacji: "recepcja", volt: 230, typ: "HNC 25/4/003", amper_wywolania_pomiar: 27, czas_pomiar: 34,
+
+    - producent: "EATON", miejsce instalacji: "recepcja", volt: 230, typ: "HNC 40/4/003", amper_wywolania_pomiar: 26, czas_pomiar: 23,
+    - producent: "EATON", miejsce instalacji: "recepcja", volt: 230, typ: "HNC 40/4/003", amper_wywolania_pomiar: 28, czas_pomiar: 30,
+
+    - producent: "ABB", miejsce instalacji: "recepcja", volt: 230, typ: "FH202 25/2/003", amper_wywolania_pomiar: 12, czas_pomiar: 16,
+    - producent: "ABB", miejsce instalacji: "recepcja", volt: 230, typ: "FH202 25/2/003", amper_wywolania_pomiar: 19, czas_pomiar: 19,
+    - producent: "ABB", miejsce instalacji: "recepcja", volt: 230, typ: "FH202 25/2/003", amper_wywolania_pomiar: 27, czas_pomiar: 22,
+    - producent: "ABB", miejsce instalacji: "recepcja", volt: 230, typ: "FH202 25/2/003", amper_wywolania_pomiar: 13, czas_pomiar: 24,
+    - producent: "ABB", miejsce instalacji: "recepcja", volt: 230, typ: "FH202 25/2/003", amper_wywolania_pomiar: 27, czas_pomiar: 36,
+    - producent: "ABB", miejsce instalacji: "recepcja", volt: 230, typ: "FH202 25/2/003", amper_wywolania_pomiar: 20, czas_pomiar: 26,
+    - producent: "ABB", miejsce instalacji: "recepcja", volt: 230, typ: "FH202 25/2/003", amper_wywolania_pomiar: 27, czas_pomiar: 18,
+    - producent: "ABB", miejsce instalacji: "recepcja", volt: 230, typ: "FH202 25/2/003", amper_wywolania_pomiar: 15, czas_pomiar: 23,
+    - producent: "ABB", miejsce instalacji: "recepcja", volt: 230, typ: "FH202 25/2/003", amper_wywolania_pomiar: 19, czas_pomiar: 27,
+
+    - producent: "ABB", miejsce instalacji: "recepcja", volt: 230, typ: "FH204 25/4/003", amper_wywolania_pomiar: 16, czas_pomiar: 12,
+    - producent: "ABB", miejsce instalacji: "recepcja", volt: 230, typ: "FH204 25/4/003", amper_wywolania_pomiar: 21, czas_pomiar: 19,
+    - producent: "ABB", miejsce instalacji: "recepcja", volt: 230, typ: "FH204 25/4/003", amper_wywolania_pomiar: 16, czas_pomiar: 22,
+    - producent: "ABB", miejsce instalacji: "recepcja", volt: 230, typ: "FH204 25/4/003", amper_wywolania_pomiar: 18, czas_pomiar: 23,
+
+    - producent: "ABB", miejsce instalacji: "recepcja", volt: 230, typ: "FH204 40/4/003", amper_wywolania_pomiar: 23, czas_pomiar: 21,
+    - producent: "ABB", miejsce instalacji: "recepcja", volt: 230, typ: "FH204 40/4/003", amper_wywolania_pomiar: 21, czas_pomiar: 19,
+    - producent: "ABB", miejsce instalacji: "recepcja", volt: 230, typ: "FH204 40/4/003", amper_wywolania_pomiar: 22, czas_pomiar: 22,
+    - producent: "ABB", miejsce instalacji: "recepcja", volt: 230, typ: "FH204 40/4/003", amper_wywolania_pomiar: 27, czas_pomiar: 19,
+    - producent: "ABB", miejsce instalacji: "recepcja", volt: 230, typ: "FH204 40/4/003", amper_wywolania_pomiar: 26, czas_pomiar: 17,
+
+    - producent: "LEGRAND", miejsce instalacji: "recepcja", volt: 230, typ: "090 56 25/2/003", amper_wywolania_pomiar: 24, czas_pomiar: 22,
+    - producent: "LEGRAND", miejsce instalacji: "recepcja", volt: 230, typ: "090 56 25/2/003", amper_wywolania_pomiar: 22, czas_pomiar: 22,
+    - producent: "LEGRAND", miejsce instalacji: "recepcja", volt: 230, typ: "090 56 25/2/003", amper_wywolania_pomiar: 26, czas_pomiar: 23,
+    - producent: "LEGRAND", miejsce instalacji: "recepcja", volt: 230, typ: "090 56 25/2/003", amper_wywolania_pomiar: 27, czas_pomiar: 25,
+    - producent: "LEGRAND", miejsce instalacji: "recepcja", volt: 230, typ: "090 56 25/2/003", amper_wywolania_pomiar: 21, czas_pomiar: 28,
+    - producent: "LEGRAND", miejsce instalacji: "recepcja", volt: 230, typ: "090 56 25/2/003", amper_wywolania_pomiar: 20, czas_pomiar: 21,
+    - producent: "LEGRAND", miejsce instalacji: "recepcja", volt: 230, typ: "090 56 25/2/003", amper_wywolania_pomiar: 28, czas_pomiar: 20,
+
+    - producent: "HAGER", miejsce instalacji: "recepcja", volt: 230, typ: "CDC425J 25/4/003", amper_wywolania_pomiar: 28, czas_pomiar: 20
 
 rezystancja izolacji mieszkania:
-    miejsce instalacji: "biuro-portiernia",
+    miejsce instalacji: "basen",
     przewody:
-    - YDY_5x4_mm2: 1,
-    - YDYp_3x2_5_mm2: 1,
-    - YDYp_3x1_5_mm2: 8,
-    - YDYp_5x2_5_mm2: 0,
+    - YDY_5x16_mm2: 1,
+    - YDYp_3x1_5_mm2: 23,
+    - YDYp_3x2_5_mm2: 30,
+    - YDYp_5x2_5_mm2: 14,
     - ileFaz: 3
 
 uklad_zasilania: TN-S,
