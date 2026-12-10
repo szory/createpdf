@@ -70,7 +70,8 @@ def json_details_of_offer(query):
                     "pomiar": odczyt liczbowy (np. 0.56), typ float, a jeśli w opisie jest "NU" to wartość "NU", typ string (każde gniazdo z opisu musi mieć swój wpis, także z "NU"),
                     "typ": typ bezpiecznika (domyślna-wartość="B", dostępne typy["B","C","gF","L"]), typ string,
                     "amper": ilość amper bezpiecznika (domyślna-wartość=16), typ int,
-                    "volt": ilość volt (domyślna-wartość=230, dostępne wartości[230,400]), typ int
+                    "volt": ilość volt (domyślna-wartość=230, dostępne wartości[230,400]), typ int,
+                    "opis_usterki": opis usterki gniazda, jeśli jest podany w opisie (domyślna-wartość=""), typ string
                 }}
             ],
             "rcd":[

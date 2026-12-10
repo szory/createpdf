@@ -5,6 +5,7 @@ import urllib.request
 from io import BytesIO
 from xhtml2pdf.files import pisaFileObject
 import json
+from html import escape
 
 from models.dataProtocol import DataProtocol, PetlaZwarcia, Rcd, RezystancjaIzolacjiMieszkania, TypPrzewodu
 
@@ -396,19 +397,29 @@ def parse_html_protokol_petli_zwarcia(json: DataProtocol, html_source):
     usterki_lista: list[str] = []
     lista_petla_zwarcia: list[PetlaZwarcia] = json.petla_zwarcia
 
-    i = 1
+    # gniazda z dobrym pomiarem, ale z opisem usterki
+    pozostale_usterki: list[str] = []
+
     for item in lista_petla_zwarcia:
         getCountIA = countIA(item)
         computedPetla = item["volt"] / getCountIA
 
         if type(item["pomiar"]) == float:
-            if (item["pomiar"] > computedPetla):
-                usterki_lista.append(str(i) + ") Lokalizacja: " + item["lokalizacja"] + ", Gniazdo nr: " + item["nr"])
-                i = i + 1
-        elif type(item["pomiar"]) == str:
-            if (item["pomiar"] == "BU" or item["pomiar"] == "NU" or item["pomiar"] == "US"):
-                usterki_lista.append(str(i) + ") Lokalizacja: " + item["lokalizacja"] + ", Gniazdo nr: " + item["nr"] + (", usterka gniazda" if item["pomiar"] == "US" else ""))
-                i = i + 1
+            brak_skutecznosci = item["pomiar"] > computedPetla
+        else:
+            brak_skutecznosci = item["pomiar"] in ("BU", "NU", "US")
+
+        # starsze pliki JSON nie mają klucza "opis_usterki"
+        opis = escape((item.get("opis_usterki") or "").strip())
+        gniazdo = "Lokalizacja: " + item["lokalizacja"] + ", Gniazdo nr: " + item["nr"]
+
+        if brak_skutecznosci:
+            if not opis and item["pomiar"] == "US":
+                opis = "usterka gniazda"
+            usterki_lista.append(gniazdo + (", Opis usterki: " + opis if opis else ""))
+        elif opis:
+            pozostale_usterki.append(gniazdo + "," + opis)
+
     orzeczenie = """
         Pomiary impedancji pętli zwarcia spełniają wymagania normy PN-HD 60364-4-41:2017-09
         <br/><br/>
@@ -422,8 +433,8 @@ def parse_html_protokol_petli_zwarcia(json: DataProtocol, html_source):
                 Wykaz obiektów dotyczących braku skuteczności uziemienia:
                 <br/><br/>
         """
-        for item in usterki_lista:
-            orzeczenie += item + "<br/>"
+        for nr, usterka in enumerate(usterki_lista, start=1):
+            orzeczenie += f"{nr}) {usterka}<br/>"
         orzeczenie += "<br/>(wskazanie miejsc usterek w poszczególnych obiektach - patrz schematy/rysunki obiektów)"
 
         if (len(usterki_lista) < len(lista_petla_zwarcia)):
@@ -432,6 +443,12 @@ def parse_html_protokol_petli_zwarcia(json: DataProtocol, html_source):
                     <br/>
                     Pomiary i próby impedancji pętli zwarciowej wykonano zgodnie z normą PN-HD 60364-6:2016-07
                 """
+
+    if pozostale_usterki:
+        orzeczenie += "<br/><br/>Pozostałe usterki:<br/><br/>"
+        # numeracja jest kontynuacją listy braków skuteczności uziemienia
+        for nr, usterka in enumerate(pozostale_usterki, start=len(usterki_lista) + 1):
+            orzeczenie += f"{nr}) {usterka}<br/>"
 
     html_source = html_source.replace("{{orzeczenie}}", orzeczenie)
 
@@ -470,7 +487,7 @@ if __name__ == "__main__":
     #
     # E:\\POMIARY\\ELEKTRYCZNE\\schematy\\Borkowo_Mietowa\\Borkowo - Mietowa - 3.json
     # not worry about closing files, the with statement takes care of that.
-    with open("""E:\POMIARY\ELEKTRYCZNE\schematy\Gdańsk-Szafarnia-11\Basen\Basen.json""", 'r', encoding='utf-8') as file:
+    with open("""E:\POMIARY\ELEKTRYCZNE\schematy\Gdańsk-Szafarnia-11\Części-Wspólne\Hala-CO\Hala-CO.json""", 'r', encoding='utf-8') as file:
         data = json.load(file)
 
     dr = DataProtocol(**data)

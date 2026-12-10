@@ -97,13 +97,15 @@ class Rcd:
 
 
 class PetlaZwarcia:
-    def __init__(self,lokalizacja: str, nr: str, pomiar: float | str, typ:str, amper: int, volt: int):
+    def __init__(self,lokalizacja: str, nr: str, pomiar: float | str, typ:str, amper: int, volt: int,
+                 opis_usterki: str = ""):
         self.lokalizacja = lokalizacja
         self.nr = nr
         self.pomiar = pomiar
         self.typ = typ
         self.amper = amper
         self.volt = volt
+        self.opis_usterki = opis_usterki
 
 
 class DataProtocol:

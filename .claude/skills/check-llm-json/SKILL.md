@@ -15,7 +15,7 @@ Goal: verify the JSON produced by `json_details_of_offer(query)` in `create_json
 3. Make sure `<scratchpad>/out.txt` is UTF-8 without BOM and Polish characters are intact (read it back with the Read tool, not via console `print`: Windows consoles show `ń`, `ż` as `�` even when the data is fine).
 4. Compare the JSON with the content of `query_json.txt`, field by field:
    - header: `data`, `adres`, `miejsce_badan`
-   - `petla_zwarcia`: entry count per location, `pomiar` values, `nr` running 1..N, defaults (`B`, 16, 230)
+   - `petla_zwarcia`: entry count per location, `pomiar` values, `nr` running 1..N, defaults (`B`, 16, 230), `opis_usterki` (default `""`)
    - `rcd`: count, `producent`, `typ`, `amper_rcd` (digits before `/` in `typ`), `amper_wywolania` (default 30), `amper_wywolania_pomiar`, `czas_pomiar`, `usterki` ("brak")
    - `rezystancjaIzolacjiMieszkania`: counts of each cable type, `ileFaz`, string `nr`
    - `rezystancjaIzolacji` is `[]`; `uklad_zasilania`; `napiecie_sieci_zasilajacej`
