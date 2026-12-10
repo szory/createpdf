@@ -54,3 +54,4 @@ report.xml
 *.tmp
 *.swp
 out.txt
+query_json.txt

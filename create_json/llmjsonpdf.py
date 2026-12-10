@@ -18,7 +18,7 @@ from langchain_core.output_parsers import StrOutputParser
 
 # Configuration
 BASE_URL = "http://localhost:11434"
-MODEL_NAME = "gpt-oss:120b-cloud"
+MODEL_NAME = "gpt-oss:20b"
 # llama 3.2
 # qwen3:30b
 # gpt-oss:120b-cloud
@@ -53,10 +53,13 @@ def json_details_of_offer(query):
                 "YKY_5x10_mm2": ilość obwodów (domyślna wartość "0"), typ string,
                 "YAKXS_5x25_mm2": ilość obwodów (domyślna wartość "0"), typ string,
                 "YDY_5x4_mm2": ilość obwodów (domyślna wartość "0"), typ string,
+                "YDY_5x6_mm2": ilość obwodów (domyślna wartość "0"), typ string,
+                "YKY_3x4_mm2": ilość obwodów (domyślna wartość "0"), typ string,
                 "YDYp_3x2_5_mm2": ilość obwodów (domyślna wartość "0"), typ string,
                 "YDYp_3x1_5_mm2": ilość obwodów (domyślna wartość "0"), typ string,
                 "YDYp_2x2_5_mm2": ilość obwodów (domyślna wartość "0"), typ string,
                 "YDYp_5x2_5_mm2": ilość obwodów (domyślna wartość "0"), typ string
+                "YDY_4x1_5_mm2": ilość obwodów (domyślna wartość "0"), typ string
             }},
 
             "petla_zwarcia":[
@@ -91,13 +94,17 @@ def json_details_of_offer(query):
                     "ileFaz": ilość faz (domyślna wartość "3", dostępne wartości["1","3"]), typ string,
                     "przewody": {{
                         "YKY_5x10_mm2": ilość obwodów (domyślna wartość "0"), typ string,
+                        "YKY_3x4_mm2": ilość obwodów (domyślna wartość "0"), typ string,
+                        "YKY_5x6_mm2": ilość obwodów (domyślna wartość "0"), typ string,
                         "YAKXS_5x25_mm2": ilość obwodów (domyślna wartość "0"), typ string,
                         "YDY_3x4_mm2": ilość obwodów (domyślna wartość "0"), typ string,
                         "YDY_5x4_mm2": ilość obwodów (domyślna wartość "0"), typ string,
                         "YDYp_3x2_5_mm2": ilość obwodów (domyślna wartość "0"), typ string,
                         "YDYp_3x1_5_mm2": ilość obwodów (domyślna wartość "0"), typ string,
                         "YDYp_2x2_5_mm2": ilość obwodów (domyślna wartość "0"), typ string,
-                        "YDYp_5x2_5_mm2": ilość obwodów (domyślna wartość "0"), typ string
+                        "YDYp_5x2_5_mm2": ilość obwodów (domyślna wartość "0"), typ string,
+                        "YDYp_5x1_5_mm2": ilość obwodów (domyślna wartość "0"), typ string,
+                        "YDY_4x1_5_mm2": ilość obwodów (domyślna wartość "0"), typ string
                     }}
                 }}
             ],
