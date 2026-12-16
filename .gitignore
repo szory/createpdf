@@ -55,3 +55,6 @@ report.xml
 *.swp
 out.txt
 query_json.txt
+
+# Wygenerowane protokoły
+protokoly_pdf/

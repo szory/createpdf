@@ -418,7 +418,7 @@ def parse_html_protokol_petli_zwarcia(json: DataProtocol, html_source):
                 opis = "usterka gniazda"
             usterki_lista.append(gniazdo + (", Opis usterki: " + opis if opis else ""))
         elif opis:
-            pozostale_usterki.append(gniazdo + "," + opis)
+            pozostale_usterki.append(gniazdo + ", Opis usterki: " + opis)
 
     orzeczenie = """
         Pomiary impedancji pętli zwarcia spełniają wymagania normy PN-HD 60364-4-41:2017-09
@@ -487,7 +487,7 @@ if __name__ == "__main__":
     #
     # E:\\POMIARY\\ELEKTRYCZNE\\schematy\\Borkowo_Mietowa\\Borkowo - Mietowa - 3.json
     # not worry about closing files, the with statement takes care of that.
-    with open("""E:\POMIARY\ELEKTRYCZNE\schematy\Gdańsk-Szafarnia-11\Części-Wspólne\Hala-CO\Hala-CO.json""", 'r', encoding='utf-8') as file:
+    with open("""E:\POMIARY\ELEKTRYCZNE\schematy\Gdańsk-Szafarnia-11\Mieszkania-Klatki\A\klatka_A.json""", 'r', encoding='utf-8') as file:
         data = json.load(file)
 
     dr = DataProtocol(**data)

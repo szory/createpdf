@@ -18,13 +18,18 @@ class RezystancjaIzolacji:
 
 class TypPrzewodu(Enum):
     # nazwa = klucz używany w pliku JSON, wartość = nazwa wyświetlana w protokole
+    YKY_1x120_mm2 = "YKY 1x120 mm2"
     YAKXS_5x120_mm2 = "YAKXS 5x120 mm2"
     YAKXS_4x70_mm2 = "YAKXS 4x70 mm2"
     YAKXS_4x50_mm2 = "YAKXS 4x50 mm2"
     YAKXS_5x25_mm2 = "YAKXS 5x25 mm2"
     YKY_4x25_mm2 = "YKY 4x25 mm2"
     YKY_4x10_mm2 = "YKY 4x10 mm2"
+    YKY_5x25_mm2 = "YKY 5x25 mm2"
     YKY_5x10_mm2 = "YKY 5x10 mm2"
+    YKY_5x16_mm2 = "YKY 5x16 mm2"
+    YKY_5x50_mm2 = "YKY 5x50 mm2"
+    YKY_5x35_mm2 = "YKY 5x35 mm2"
     YKY_3x4_mm2 = "YKY 3x4 mm2"
     YKY_5x6_mm2 = "YKY 5x6 mm2"
     OWY_5x6_mm2 = "OWY 5x6 mm2"

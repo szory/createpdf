@@ -52,7 +52,10 @@ def json_details_of_offer(query):
             "przewody": {{
                 "YKY_5x10_mm2": ilość obwodów (domyślna wartość "0"), typ string,
                 "YAKXS_5x25_mm2": ilość obwodów (domyślna wartość "0"), typ string,
+                "YKY_5x50_mm2": ilość obwodów (domyślna wartość "0"), typ string,
+                "YKY_5x35_mm2": ilość obwodów (domyślna wartość "0"), typ string,
                 "YDY_5x4_mm2": ilość obwodów (domyślna wartość "0"), typ string,
+                "YDY_5x10_mm2": ilość obwodów (domyślna wartość "0"), typ string,
                 "YDY_5x6_mm2": ilość obwodów (domyślna wartość "0"), typ string,
                 "YDY_5x16_mm2": ilość obwodów (domyślna wartość "0"), typ string,
                 "YKY_3x4_mm2": ilość obwodów (domyślna wartość "0"), typ string,
@@ -113,6 +116,11 @@ def json_details_of_offer(query):
             "uklad_zasilania": (domyślna wartość "TN-S", dostępne wartości["TN-S","TN-C-S","TN-C"]), typ string,
             "napiecie_sieci_zasilajacej": ilość volt (domyślna-wartość="400V", dostępne wartości["230V","400V"]), typ string
         }}
+
+        ### Kolejność przewodów w obu obiektach "przewody":
+        - przewody wymienione w opisie zapisz w takiej kolejności, w jakiej występują w opisie, a nie w kolejności ze schematu,
+        - w górnym obiekcie "przewody" obowiązuje kolejność pierwszego wystąpienia przewodu w całym opisie,
+        - przewody ze schematu, których nie ma w opisie (z wartością "0"), dopisz na końcu.
 
         ## wygeneruj tylko kod JSON, bez opisu, bez wyjaśnień.
     '''
